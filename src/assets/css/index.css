@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    list-style: none;
+}
+@font-face {
+    font-family: 'es-font';
+    src: url('../font/Bungee-Regular.ttf');
+    ont-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+html::-webkit-scrollbar {
+    display: none;
+  }
+html{
+    overflow-x: hidden;
+}
+body{
+    font-family: 'es-font',sans-serif,Verdana;
+    font-size:14px;
+}
+a{
+    text-decoration: none;
+    color:#3f69a7;
+}
